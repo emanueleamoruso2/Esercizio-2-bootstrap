@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Esercizio_rifatto</title>
+    <!-- CDN BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- ICONS BOOTSTRAP -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./style-es_rifatto.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-dark text-white py-1 position-fixed top-0 w-100 ">
+        <div class="container-fluid">
+            <a class="navbar-brand text-white" href="#">Blog Cinema</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent ">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 ">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="#">Chi siamo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">I nostri film</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" aria-disabled="true">Le novità</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header class="container-fluid">
+        <div class="row align-items-center justify-content-center vh-100">
+            <div class="col-12 title_blog text-dark text-center">
+                <h1>Blog Cinema</h1>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Occupiamoci adesso degli articoli -->
+    <div class="container">
+        <div class="row vh-50 justify-content-center align-items-center">
+            <div class="col-12">
+                <h2 class="text-white text-center mt-5">Tutti gli articoli</h2>
+            </div>
+            <div class="col-12 col-md-3 d-flex justify-content-center my-3">
+                <div class="card bg-dark text-white" style="width: 18rem;">
+                    <img src="https://www.nostrofiglio.it/site_stored/imgs/0005/013/cinemabambini.jpg" class="card-img-top" alt="image1">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-outline-light">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-3 d-flex justify-content-center my-3">
+                <div class="card bg-dark text-white" style="width: 18rem;">
+                    <img src="https://media.istockphoto.com/id/1478374885/it/foto/famiglia-gioiosa-che-guarda-film-al-cinema.jpg?s=612x612&w=0&k=20&c=w0OdkJMFYW9xi-gERvVWjbFXW6MQflyd_mstZQa4Nbo=" class="card-img-top" alt="image2">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-outline-light">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-3 d-flex justify-content-center my-3">
+                <div class="card bg-dark text-white" style="width: 18rem;">
+                    <img src="https://boxofficebiz.it/wp-content/uploads/2025/10/004_TRON_ARES_REPORTAGE-scaled.jpg" class="card-img-top" alt="image2">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-outline-light">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- CAROSELLO IMMAGINI -->
+     <h2 class="text-center text-white my-3">Carosello Immagini</h2>
+    <div id="carouselExample" class="carousel slide vh-50">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://picsum.photos/1000" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://picsum.photos/1001" class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://picsum.photos/1002" class="d-block w-100" alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div> 
+    
+    <!-- FINE CAROSELLO -->
+     <h2 class="text-center text-white my-3">Accordion</h2>
+    <!-- Inizio Accordion -->
+     <div class="accordion" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        Accordion Item #1
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Accordion Item #2
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Accordion Item #3
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Fine accordion -->
+
+
+    <!-- Form lavora con noi -->
+    <section class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 my-5 text-white text-center">
+                <h2>Lavora con noi</h2>
+            </div>
+            <div class="col-12 col-md-4">
+                <form class="bg-secondary rounded-4 p-3">
+                    <div class="mb-3 text-white">
+                        <label for="exampleInputEmail1" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                        <div id="emailHelp" class="form-text text-white">We'll never share your email with anyone else.</div>
+                    </div>
+                    <div class="mb-3 text-white">
+                        <label for="exampleInputPassword1" class="form-label">Password</label>
+                        <input type="password" class="form-control" id="exampleInputPassword1">
+                    </div>
+                    <div class="mb-3 form-check text-white">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                    </div>
+                    <button type="button" class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        Invia
+                    </button>
+                </form>
+            </div>
+        </div>
+        <!-- Aggiungiamo una modale al bottone -->
+        <!-- Button trigger modal -->
+        
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="exampleModalLabel">Grazie per averci contattato</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus sequi facilis nulla, quam laborum incidunt sed laboriosam deleniti mollitia debitis labore, minima expedita soluta asperiores provident dolores quis, nesciunt consectetur!</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    <footer class="contenitor-fluid">
+        <div class="row text-white justify-content-evenly align-items-center bg-secondary mt-5 footer_custom mx-0">
+            <div class="col-12 col-md-3 d-flex justify-content-center">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum sunt, debitis tempora facilis vitae numquam corrupti, veritatis optio ipsam quo a eius! Placeat optio asperiores, exercitationem quaerat accusamus autem adipisci. Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum perspiciatis possimus rerum</p>
+            </div>
+            <div class="col-12 col-md-3 d-flex justify-content-center">
+                <ul>
+                    <li> Link Uno</li>
+                    <li> Link Due</li>
+                    <li> Link Tre</li>
+                </ul>
+            </div>
+            <div class="col-12 col-md-3 d-flex justify-content-center">
+                <ul>
+                    <li> Link Instagram <i class="bi bi-facebook"></i></li>
+                    <li> Link Facebook <i class="bi bi-twitter"></i></li>
+                    <li> Link Twitter <i class="bi bi-instagram"></i></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
